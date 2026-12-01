@@ -2,18 +2,18 @@ let opcao = prompt("Escolha uma opção:\n1 - Ver hora atual\n2 - Dizer Olá\n3 
 
 switch (opcao) {
     case "1":
-    console.log("Hora atual: " + new Date().toLocaleTimeString());
+    alert("Hora atual: " + new Date().toLocaleTimeString());
     break;
 
     case "2":
-    console.log("Olá! Seja bem-vindo (a)!");
+    alert("Olá! Seja bem-vindo (a)!");
     break;
 
     case "3":
-    console.log("Saindo do programa...");
+    alert("Saindo do programa...");
     break;
 
     default:
-    console.log("Opção inválida.");
+    alert("Opção inválida.");
     
 }
