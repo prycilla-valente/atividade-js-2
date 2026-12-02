@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade JS 2 - Exercício 7</title>
+    <style>
+         body {
+            margin: 0;
+            padding: 0;
+            font: normal 20pt Arial;
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Cadastro de Nomes</h1>
+    
+    <script>
+        let nomes = [];
+        let continuar;
+        do {
+            let nome = prompt("Digite um nome:");
+            nomes.push(nome);
+
+            continuar = prompt("Deseja cadastrar outro nome? (sim/não)");
+            
+        } while (continuar.toLowerCase() === "sim");
+
+        let procurar = prompt("Digite o nome que deseja procurar:");
+
+        if (nomes.includes(procurar)) {
+            alert("O nome " + procurar + " foi encontrado na lista!");
+        } else {
+            alert("O nome " + procurar + " não foi encontrado na lista!");
+        }
+
+    </script>
+
+
+</body>
+</html>
