@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade JS 2 - Exercício 9</title>
+    <style>
+         body {
+            margin: 0;
+            padding: 0;
+            font: normal 20pt Arial;
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Descubra se essa palavra é um palíndromo</h1>
+    <p>Lembrando que <strong>palíndromo</strong> é uma palavra que pode ser lida da mesma forma de trás para frente.</p>
+    
+    <script>
+        let palavra = prompt("Digite uma palavra:");
+        palavra = palavra.toLowerCase();
+        let inverso = "";
+        for (let i = palavra.length -1; i >= 0; i--) {
+            inverso += palavra[i];
+            
+        }
+        if (palavra === inverso) {
+            alert("A palavra " + palavra + " é um palíndromo!");
+        } else {
+            alert("A palavra " + palavra + " não é um palíndromo!");
+        }
+    </script>
+
+
+</body>
+</html>
