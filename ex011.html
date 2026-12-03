@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade JS 2 - Exercício 11</title>
+    <style>
+         body {
+            margin: 0;
+            padding: 0;
+            font: normal 20pt Arial;
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Calcular Fatorial</h1>
+    <p>Fatorial de um número é o resultado da multiplicação desse número por todos os seus antecessores até chegar a 1.</p>
+
+    
+    
+    <script>
+        function calcularFatorial(numero) {
+            let fatorial = 1;
+
+            for (let i = numero; i > 1; i--) {
+                fatorial = fatorial * i;
+
+            }
+            return fatorial;
+
+        }
+        
+        let numero = Number(prompt("Digite um número:"));
+
+        let resultado = calcularFatorial(numero);
+        alert("O fatorial de " + numero + " é " + resultado);
+    </script>
+
+
+</body>
+</html>
