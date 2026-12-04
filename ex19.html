@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade JS 2 - Exercício 19</title>
+    <style>
+         body {
+            margin: 0;
+            padding: 0;
+            font: normal 20pt Arial;
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Simulador de Caixa eletrônico</h1>
+     
+    
+    <script>
+      let valor = Number(prompt("Digite o valor que deseja sacar:"));
+      let notas = [100, 50, 20, 10, 5];
+      let resultado = "";
+      for (let i = 0; i < notas.length; i++) {
+          let quantidade = Math.floor(valor / notas[i]);
+          if (quantidade > 0) {
+              resultado += quantidade + " nota(s) de R$ " + notas[i] + "\n";
+              valor %= notas[i];
+          }
+      }
+      alert("Notas necessárias:\n" + resultado);
+    </script>
+
+
+
+</body>
+</html>
